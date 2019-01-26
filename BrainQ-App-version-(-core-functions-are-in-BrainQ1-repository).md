@@ -32,7 +32,9 @@ Functional analysis:
 4.  Spatial spectral analysis
 
 Localization(results from zeffiro visualized and evaluated):
-1.Grouped scatter of theta0(Y1 for data1, Y2 for data2),location(Y11 for data1, Y21 for data2),hyperprior(Y12 for data1, Y22 for data2), noise(Y13 for data1, Y23 for data2)
+1.Grouped scatter of theta0(Y1 for data1, Y2 for data2),
+location(Y11 for data1, Y21 for data2),hyperprior(Y12 for data1, Y22 for data2), 
+noise(Y13 for data1, Y23 for data2)
 2.location prediction by SVM
 3.theta 0 of inverse results evaluated by SVM 
 
