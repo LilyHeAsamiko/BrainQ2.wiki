@@ -12,8 +12,8 @@ Data:(Complete data please find in the second link. They are too large to be upl
 4. data2 ( 64 samples combining EEG and MEG.)
 
 Important variables of our interests:
-zef_EEG_measurements (71*360); More reliable at superficial channels
-zef_MEG_measurements (271*360); More robust to noise
+zef_EEG_measurements (71 * 360); More reliable at superficial channels
+zef_MEG_measurements (271 * 360); More robust to noise
 zef_EEG_sensors (coordinates are in the first three dimensions);
 zef_MEG_sensors (coordinates are in the first three dimensions);
 
