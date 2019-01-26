@@ -38,3 +38,9 @@ noise(Y13 for data1, Y23 for data2)
 2.location prediction by SVM
 3.theta 0 of inverse results evaluated by SVM 
 
+Articles:
+https://drive.google.com/file/d/1PmD1cDCWHdX73fL5coMF8qa2zhDSZ9ui/view?usp=sharing
+https://drive.google.com/file/d/1ldE0rynZRohdZkFxR-Dn1FqOerdm9bF4/view?usp=sharing
+https://drive.google.com/file/d/1HDyi1yJKnPz0cvJPOt-cK0qkcKs6KG4V/view?usp=sharing
+https://drive.google.com/file/d/15Jft4raTKGcsZDXRbp8i0zJBNgVvJoTy/view?usp=sharing
+https://drive.google.com/file/d/1b1PfjHf_1odgdJvIw10U3GbSq8I-ZGmQ/view?usp=sharing
