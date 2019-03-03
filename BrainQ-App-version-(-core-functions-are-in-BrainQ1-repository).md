@@ -3,7 +3,7 @@ One video showing the usage of it:
 https://tuni-my.sharepoint.com/:f:/g/personal/qin_he_tuni_fi/EmIQcE-Up5BPq5rZBXR-0JoB2fLpIB32yuKIKxCGPaMrZA?e=hURk79
 
 Find whole package here:
-https://tuni-my.sharepoint.com/:f:/r/personal/qin_he_tuni_fi/Documents/BrainQ/app%20new?csf=1&e=GJubyZ
+https://tuni-my.sharepoint.com/:f:/g/personal/qin_he_tuni_fi/EmIQcE-Up5BPq5rZBXR-0JoB2fLpIB32yuKIKxCGPaMrZA?e=hURk79
 Data:(Complete data please find in the second link. They are too large to be uploaded here.)
 1. zef_eeg ( include the measurement results of the effective 71 electrodes)
 2. zef_meg ( include the measurement results of the effective 271 coils.)
