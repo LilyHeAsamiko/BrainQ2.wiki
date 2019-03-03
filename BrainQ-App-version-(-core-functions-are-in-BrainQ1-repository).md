@@ -1,7 +1,6 @@
 Welcome to the BrainQ2 wiki!
 One video showing the usage of it:
-https://tuni-my.sharepoint.com/:
-v:/g/personal/qin_he_tuni_fi/Eey26abQUKVGqs1LmG-pvp4Bx0XZfolXA--PhX3jtIQqIA?e=ktUbzP
+https://tuni-my.sharepoint.com/:f:/g/personal/qin_he_tuni_fi/EmIQcE-Up5BPq5rZBXR-0JoB2fLpIB32yuKIKxCGPaMrZA?e=hURk79
 
 Find whole package here:
 https://tuni-my.sharepoint.com/:f:/r/personal/qin_he_tuni_fi/Documents/BrainQ/app%20new?csf=1&e=GJubyZ
