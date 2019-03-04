@@ -1,6 +1,7 @@
 Welcome to the BrainQ2 wiki!
-One video showing the usage of it:
-https://drive.google.com/open?id=1upNAzZxgf8WhTNGtq1tldqaynametda0
+Two videos showing the usage of it:
+https://drive.google.com/open?id=1upNAzZxgf8WhTNGtq1tldqaynametda0(functions)
+https://drive.google.com/open?id=17tVZYU7MW4CCAe1UmWlIHf531_euk1vH(display).
 
 Find whole package here:
 https://tuni-my.sharepoint.com/:f:/g/personal/qin_he_tuni_fi/EmIQcE-Up5BPq5rZBXR-0JoB2fLpIB32yuKIKxCGPaMrZA?e=hURk79
